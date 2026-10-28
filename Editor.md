@@ -1,3 +1,6 @@
+# WARNING: This page will be outdated very soon. Please do not commit to creating a level right now, as the core editor will entirely change very soon.
+
+
 The Pixie Editor is made to be as simple as possible, such that anyone can pick it up and understand how it works quickly.
 ### <img width="268" height="464.5" alt="image" src="https://github.com/user-attachments/assets/11533a34-a876-4594-b885-33d00f76236a" /> 
 The editor is split into two parts: the gameplay, and the bottom gameplay options.
