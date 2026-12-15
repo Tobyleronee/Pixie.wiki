@@ -1,0 +1,2 @@
+# Early Development
+Pixie began development as a challenge for the developer, [Tobylerone](https://github.com/Tobyleronee). Throughout much of their childhood, they would create various small programming projects, utilizing Scratch, Python, and JavaScript. However, they never committed to creating a large project, and as such, were always on the lookout for new project ideas.
